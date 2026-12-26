@@ -57,12 +57,11 @@ contextual-coach/app/src/main/
 
 ---
 
-## 3. Known Issues & Priority Remediations
+## 3. Known Issues
 
-1. **`Generation.getClient()` Fix:** `GeminiNanoIntentEngine.kt` and `OnDeviceWorkflowGenerator.kt` call a non-existent `Generation.getClient()` static. Real on-device Gemini on Android uses AICore / `GenerativeModel` / `AiSession`.
-2. **Intent to Action Wiring:** `PatternEngine.suggestion()` / `WorkflowExecutor.execute()` needs `IntentResult.suggestedAction` and `executionPayload` wired into `WorkflowAction`.
-3. **Denylist Harmonization:** Align `PatternEngine.isSensitive()` with `ContextGuard.kt` (ensure `health`/`medical` are covered in both).
-4. **Main Thread Performance:** Offload `AccessibilityMonitor.kt` event-history serialization from the main thread into background coroutine.
+1. **Intent to action wiring:** `GeminiNanoIntentEngine` returns `suggestedAction` and `executionPayload`, but nothing turns them into a `WorkflowAction` yet.
+
+Checked against the code on 2026-12-26.
 
 ---
 
