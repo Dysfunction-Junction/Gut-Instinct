@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updated": "2026-09-10",
+  "version": 3,
+  "updated": "2026-12-26",
   "packages": [
     "com.chase.sig.android",
     "com.bankofamerica.digitalwallet",
@@ -37,6 +37,15 @@
     "com.android.managedprovisioning",
     "com.android.vending.billing.InAppBillingService",
     "com.google.android.apps.walletnfcrel",
-    "com.samsung.android.spay"
+    "com.samsung.android.spay",
+    "com.x8bit.bitwarden",
+    "com.dashlane",
+    "com.callpod.android_apps.keeper",
+    "proton.android.pass",
+    "com.samsung.android.samsungpass",
+    "com.samsung.android.samsungpassautofill",
+    "com.discoverfinancial.mobile",
+    "com.zellepay.zelle",
+    "com.cvs.launchers.cvs"
   ]
 }
