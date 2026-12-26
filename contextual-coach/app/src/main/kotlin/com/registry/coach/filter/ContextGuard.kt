@@ -18,6 +18,8 @@ class ContextGuard(context:Context) {
             Regex("bank", RegexOption.IGNORE_CASE),
             Regex("wallet", RegexOption.IGNORE_CASE),
             Regex("password", RegexOption.IGNORE_CASE),
+            Regex("bitwarden", RegexOption.IGNORE_CASE),
+            Regex("keepass", RegexOption.IGNORE_CASE),
             Regex("authenticator", RegexOption.IGNORE_CASE),
             Regex("medical", RegexOption.IGNORE_CASE),
             Regex("health", RegexOption.IGNORE_CASE),
@@ -63,7 +65,16 @@ class ContextGuard(context:Context) {
             "com.android.managedprovisioning",
             "com.android.vending.billing.InAppBillingService",
             "com.google.android.apps.walletnfcrel",
-            "com.samsung.android.spay"
+            "com.samsung.android.spay",
+            "com.x8bit.bitwarden",
+            "com.dashlane",
+            "com.callpod.android_apps.keeper",
+            "proton.android.pass",
+            "com.samsung.android.samsungpass",
+            "com.samsung.android.samsungpassautofill",
+            "com.discoverfinancial.mobile",
+            "com.zellepay.zelle",
+            "com.cvs.launchers.cvs"
         )
 
         fun isSensitivePackage(packageName: String): Boolean =

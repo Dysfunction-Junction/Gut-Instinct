@@ -149,7 +149,8 @@ class AccessibilityMonitor : AccessibilityService() {
         if(root==null) return ""
         val output=StringBuilder()
         fun visit(node:AccessibilityNodeInfo) {
-            if(output.length>=1500) return
+            // Never read a password field: its text is visible when the user taps "show password".
+            if(output.length>=1500 || node.isPassword) return
             node.text?.toString()?.takeIf { it.isNotBlank() }?.let { output.append(it.take(160)).append(' ') }
             node.contentDescription?.toString()?.takeIf { it.isNotBlank() }?.let { output.append(it.take(160)).append(' ') }
             for(index in 0 until node.childCount) node.getChild(index)?.let { child -> visit(child); child.recycle() }
