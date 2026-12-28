@@ -14,9 +14,8 @@ The launch table is copied from `sovereign-exocortex/apps/daemon/src/mishmash-no
 | `pieces-for-all` | `pieces-for-all` | 39400 | local memory gateway | `src/server.ts` |
 | `agent-mesh-mcp` | `agent-mesh-mcp` | 39401 | local MCP switchboard | `src/mishmash-delegate.ts` |
 | `pattern-analyzer` | `pattern-analyzer` | 39402 | pattern lifecycle ranking | `src/mishmash-delegate.ts` |
-| `registry-app` | `registry-app` | 39403 | SecondGuess staging | `mishmash/delegate.ts` |
+| `registry-app` | `sovereign-exocortex` | 39403 | Pending approvals and their one-time codes | `apps/daemon/src/approval-staging.ts` |
 | `gut-instinct` | `Gut-Instinct` | 39404 | on-device coach contract | `mishmash/delegate.mjs` |
-| `tool-registry-heartbeat` | `tool-registry-heartbeat` | 39405 | scheduled tool-inventory tasks | `mishmash/delegate.mjs` |
 
 The home proxy (often `:8787`) and PiecesOS (`:39300`) are separate local processes. They are not checkouts in this table.
 
@@ -32,4 +31,4 @@ On-disk folder is `Gut-Instinct`. The launch id and directory name in `mishmash-
 | [`mishmash/delegate.mjs`](mishmash/delegate.mjs) | loopback delegate the exocortex gateway launches |
 | [`CODEBASE_DIGEST.md`](CODEBASE_DIGEST.md) | generated digest. Prefer the Kotlin sources and `CLAUDE.md` when they disagree. |
 
-`registry-app/contextual-coach` is a second coach tree inside the Expo repo. This checkout is the one the mesh launcher starts. The lifecycle math is `pattern-analyzer`, not this app.
+`registry-app/contextual-coach` is a second coach tree inside the retired Expo repo. This checkout is the one the mesh launcher starts. The lifecycle math is `pattern-analyzer`, not this app.
